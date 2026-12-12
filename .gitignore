@@ -1,0 +1,14 @@
+/build*/
+/.deps/
+/.cache/
+/release/
+/artifacts/
+*.user
+*.log
+*.pdb
+*.dll
+*.so
+*.dylib
+/CMakeUserPresets.json
+/local-data/
+/cmake/.CMakeBuildNumber
